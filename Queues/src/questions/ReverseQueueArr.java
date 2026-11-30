@@ -1,10 +1,12 @@
 package questions;
+import java.util.*;
 
 
 public class ReverseQueueArr {
 
 	int front=-1; int rear=-1;
 	
+	// array implementation
 	void reverseQueue(int q[]){
 	    if(front==-1 || rear<front){
 	        return;
@@ -18,6 +20,17 @@ public class ReverseQueueArr {
 	        i++;
 	        j--;
 	    }
+	}
+	
+	// any other implementation
+	void reverseQueue(Queue<Integer> q) {
+		Stack<Integer> s=new Stack<>();
+		while(!q.isEmpty()) {
+			s.push(q.poll());
+		}
+		while(!s.isEmpty()) {
+			q.offer(s.pop());
+		}
 	}
 	
 }
