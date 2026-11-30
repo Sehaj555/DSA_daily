@@ -8,6 +8,11 @@ public class QueueImpUsingDeque {
 	
 	// in deque one can add and remove elements from both ends
 	
+	// addFirst(), addLast(), removeFirst(), removeLast()
+	// offerFirst(), offerLast(), pollFirst(), pollLast()
+	
+	// size(), peekFirst(),  peekLast()
+	
 	
 	
 	public static void main(String[] args) {
@@ -29,7 +34,10 @@ public class QueueImpUsingDeque {
 		System.out.println(dq.peekFirst()); // 20
 		System.out.println(dq.peekLast()); // 40
 		
-		System.out.println(dq.size());
+		System.out.println(dq.size()); // 4
+		System.out.println(dq);
+		
+		
 		
 		// ArrayDeque can NOT store null values
 //		dq.offerFirst(null);
