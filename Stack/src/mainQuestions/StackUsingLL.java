@@ -66,5 +66,14 @@ public class StackUsingLL {
 		
 		s.display();
 		
+		
+//		30
+//		20
+//		10
+//		Top: 30
+//		Removed: 30
+//		20
+//		10
+		
     }
 }

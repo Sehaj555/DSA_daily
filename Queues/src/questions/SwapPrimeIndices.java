@@ -78,4 +78,17 @@ public void swapPrimeIndices() {
 }
 
 
+//tree level order traversal 
+//preorder postorder inorder.
+//level wise print elements
+//X infix -> postfix
+//evaluate postfix
+//evaluate prefix
+//queue reverse 
+//even and odd indices
+//X balanced paranthesis  valid paranthesis
+//X same trees
+//level order mein har level ka sum nikaalna 
+
+
 }

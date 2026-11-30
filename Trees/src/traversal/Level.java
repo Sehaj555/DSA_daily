@@ -29,6 +29,36 @@ public class Level {
 		
 	}
 	
+    public static List<Integer> LevelOrderSum(Node root){
+    	
+    	Queue<Node> queue=new LinkedList<Node>();
+//    	List<List<Integer>> ans=new LinkedList<List<Integer>>();
+    	List<Integer> ans=new ArrayList<>();
+    	
+    	if(root==null) return ans;
+    	queue.offer(root);
+    	while(!queue.isEmpty()) {
+    		int levelNum=queue.size();
+    		int levelSum=0;
+//    		List<Integer> subAns=new LinkedList<Integer>();
+    		for(int i=0;i<levelNum;i++) {
+    			Node current=queue.poll();
+//    			subAns.add(current.data);
+    			levelSum+=current.data;
+    			if(current.left!=null) {
+    				queue.offer(current.left);
+    			}
+    			if(current.right!=null) {
+    				queue.offer(current.right);
+    			}
+    		}
+    		ans.add(levelSum);
+    	}
+    	return ans;
+    }
+    
+  
+	
 	public static void main(String[] args) {
 		Node root=new Node(1);
 		root.left=new Node(2);
