@@ -1,7 +1,7 @@
 package Leetcode;
 import java.util.*;
 
-public class ContainsDups_LC217 {
+public class ContainsDuplicateI_LC217 {
 	
 	 public boolean containsDuplicate(int[] nums) {
 
