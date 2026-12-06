@@ -1,5 +1,7 @@
 package collections;
 import java.util.ArrayList;
+import java.util.Iterator;
+import java.util.ListIterator;
 
 public class ArrayListDemo2 {
 	
@@ -22,6 +24,20 @@ public class ArrayListDemo2 {
 //		
 		System.out.println(al1.contains(10));
 		System.out.println(al1.indexOf(90));
+		
+		Iterator itr=al1.iterator();
+		while(itr.hasNext()) {
+			System.out.println(itr.next());
+		}
+		
+		ListIterator litr=al1.listIterator();
+		while(litr.hasNext()) {
+			litr.next();
+		}
+		while(litr.hasPrevious()) {
+			System.out.println(litr.previous());
+		}
+		
 		
 	}
 
