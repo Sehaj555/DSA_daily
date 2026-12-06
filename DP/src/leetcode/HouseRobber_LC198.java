@@ -29,6 +29,9 @@ public class HouseRobber_LC198 {
 
         return dp[n-1];
         
+        
+        
+        
         // nums=[2 7 9 3 1]
         // n=5    dp=[0 0 0 0 0]
         // n!=1 => skip

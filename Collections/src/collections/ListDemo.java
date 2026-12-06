@@ -27,7 +27,7 @@ public class ListDemo {
 		
 		System.out.println("---------------------------------");
 		
-		ListIterator litr=l.listIterator(); // forward + backward iteration
+		ListIterator litr=l.listIterator(); // forward + backward iterationhttp://www.msftconnecttest.com/redirectFD
 		while(litr.hasNext()) {
 			System.out.println(litr.next());
 		}
