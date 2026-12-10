@@ -1,4 +1,5 @@
 package heaps;
+import java.util.*;
 
 // array -> stones where stones[i]=weight of a stone
 
@@ -17,6 +18,28 @@ package heaps;
 
 public class LastStoneWeight_LC1046 {
 	
-	
+	public int lastStoneWeight(int[] stones) {
+
+        // PriorityQueue is a minHeap by default so we reverse it to make it maxHeap
+        PriorityQueue<Integer> pq=new PriorityQueue<>(Collections.reverseOrder());
+
+        for(int stone:stones){
+            pq.offer(stone);
+        }
+
+        while(pq.size()>1){
+
+            int first=pq.poll();// stone with highest weight
+            int second=pq.poll(); // stone with second highest weight
+
+            int diff=first-second;
+            if(diff>0){
+                pq.offer(diff);
+            }
+        }
+
+        return pq.isEmpty() ? 0:pq.poll();
+        
+    }
 
 }
