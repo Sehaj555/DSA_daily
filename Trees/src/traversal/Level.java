@@ -5,24 +5,22 @@ public class Level {
 	
 	static List<List<Integer>> levelOrder(Node root) {
 		Queue<Node> queue=new LinkedList<Node>();
-	    List<List<Integer>> ans = new LinkedList<List<Integer>>();
+	    List<List<Integer>> ans = new LinkedList>();
 		
 		if(root==null) return ans;
 		
 		queue.offer(root);
 		while(!queue.isEmpty()) {
 			int levelNum=queue.size();
-			List<Integer> subAns = new LinkedList<Integer>();
+			List<Integer> subAns = new LinkedList<>();
+			
 			for (int i=0;i<levelNum;i++) {
 				Node current=queue.poll();
 				subAns.add(current.data);
-				if(current.left!=null) {
-					queue.offer(current.left);
-				}
-				if(current.right!=null) {
-					queue.offer(current.right);
-				}
+				if(current.left!=null) queue.offer(current.left);
+				if(current.right!=null) queue.offer(current.right);
 			}
+			
 			ans.add(subAns);
 		}
 		return ans;
