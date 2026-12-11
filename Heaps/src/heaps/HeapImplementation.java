@@ -11,6 +11,33 @@ package heaps;
 
 // A HEAP IS NOT A FULLY SORTED BINARY TREE - For example, in a Max Heap, the left child doesn't necessarily have to be smaller than the right child. Only the parent-child condition matters
 
+
+// parent=(i-1)/2
+// leftChild=2*i+1;
+// rightChild=2*i+2;
+
 public class HeapImplementation {
 
+	int[] heap;
+	int size;
+	int capacity;
+	
+	HeapImplementation(int capacity){
+		this.capacity=capacity;
+		heap=new int[capacity];
+		size=0;
+	}
+	
+	public void insert(int value) {
+		if(size==capacity) {
+			System.out.println("Heap is full");
+			return;
+		}
+		
+		heap[size]=value;
+		int current=size;
+	}
+	
+	
+	
 }
