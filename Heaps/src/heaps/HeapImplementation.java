@@ -34,10 +34,86 @@ public class HeapImplementation {
 			return;
 		}
 		
+		// insert at the end
 		heap[size]=value;
 		int current=size;
+		size++;
+		
+		// HeapifyUp
+		while(current>0) {
+			int parent=(current-1)/2;
+			
+			if(heap[current]>heap[parent]) {
+				// swapping
+				int temp=heap[current];
+				heap[current]=heap[parent];
+				heap[parent]=temp;
+				
+				current=parent;
+			}else {
+				break;
+			}
+	     }
+	}
+	
+	
+	public int peek() {
+		if(size==0) {
+			throw new IllegalStateException("Heap is empty")
+		}
+	}
+	
+	public int extractMax() {
+		if(size==0) {
+			throw new IllegalStateException("Heap is empty");
+		}
+		
+		int max=heap[0];
+		heap[0]=heap[size-1];
+		size--;
+		
+		// restore max heap
+		heapifyDown(0);
+		return max;
+	}
+	
+	private void heapifyDown(int current) {
+		while(true) {
+			int left=2*current+1;
+			int right=2*current+2;
+			
+			int largest=current;
+			
+			if(left<size && heap[left]>heap[largest]) {
+				largest=left;
+			}
+			
+			if(right<size && heap[right]>heap[largest]) {
+				largest=right;
+			}
+			
+			if(largest==current) {
+				break;
+			}
+			
+			int temp=heap[current];
+			heap[current]=heap[largest];
+			heap[largest]=temp;
+			
+			current=largest;
+		}
+	}
+	
+	public int size() {
+		return size;
+	}
+	
+	public boolean isEmpty() {
+		return size==0;
 	}
 	
 	
 	
 }
+	
+
