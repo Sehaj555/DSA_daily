@@ -6,19 +6,19 @@ public class MissingNumber_LC268 {
 
         int length=nums.length;
         int actualSum=0;
-        int expectedSum=0;
-        for(int i=0;i<length;i++){
-            actualSum+=nums[i];
+        int arraySum=0;
+
+        for(int i=0;i<=length;i++){
+            actualSum+=i;
         }
 
-        for(int i=0;i<length+1;i++){
-            expectedSum+=i;
+        for(int i=0;i<length;i++){
+            arraySum+=nums[i];
         }
-        if(expectedSum-actualSum!=0) return expectedSum-actualSum;
-        return 0;
+        
+        return actualSum-arraySum;
 
 
         
     }
-
 }
