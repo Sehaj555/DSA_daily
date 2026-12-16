@@ -16,7 +16,7 @@ public class QueueUsingStacks_LC232 {
 	        s1.push(x); // every incoming element goes to s1. 
 	    }
 	    
-	    public int pop() {
+	    public int poll() {
 
 	        if(s2.isEmpty()){
 	            while(!s1.isEmpty()){
