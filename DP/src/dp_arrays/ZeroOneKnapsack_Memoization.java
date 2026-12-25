@@ -1,4 +1,4 @@
-package leetcode;
+package dp_arrays;
 
 public class ZeroOneKnapsack_Memoization {
 	

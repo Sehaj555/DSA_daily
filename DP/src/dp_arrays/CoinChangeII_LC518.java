@@ -1,4 +1,4 @@
-package leetcode;
+package dp_arrays;
 
 public class CoinChangeII_LC518 {
 	

@@ -1,4 +1,4 @@
-package leetcode;
+package dp_arrays;
 import java.util.*;
 
 // constraints  arr[i]=positive . this solution wont work if array has negative elements too

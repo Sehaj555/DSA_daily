@@ -1,4 +1,4 @@
-package leetcode;
+package dp_arrays;
 
 // constraints => 1 ≤ arr.size() ≤ 103
 //                0 ≤ arr[i], target ≤ 103
